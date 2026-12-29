@@ -1,10 +1,10 @@
 # Film River
 
-![The river shot of our film](media/shot_8.gif)
+![The river shot of our film](media/shot_8.webp)
 
 **A Claude skill and the scripts behind this shot.** Give them to Claude, tell it what you want, and it can build a similar river in your own scene: millions of particles, foam, spray, finer water round a moving animal, and the finished water in Blender. Everything runs on one gaming graphics card with [NVIDIA Warp](https://github.com/NVIDIA/warp).
 
-About 100 million particles, simulated in 34 minutes on an RTX 3090. [Watch the shot in full quality](media/shot_8.mp4).
+About 100 million particles, simulated in 34 minutes on an RTX 3090. [Watch the shot in 1080p](media/shot_8.mp4).
 
 ## How to use it
 1. Download this repository (green **Code** button, then **Download ZIP**) and unpack it.
@@ -18,6 +18,8 @@ Claude finds the skill by itself. It knows the order of the steps, the settings,
 ## The example that comes with it
 
 ![The example scene](media/example.gif)
+
+[Watch the example as a video](media/example.mp4).
 
 *The example scene of this repository, simulated in about 3 minutes and rendered in about 8 minutes on a laptop with 8 GB of graphics memory. Boulders and figure are simple stand-ins.*
 
